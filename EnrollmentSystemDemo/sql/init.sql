@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS Users (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    Username TEXT NOT NULL UNIQUE,
+    Password TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS Students (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    StudentNumber TEXT,
+    FullName TEXT,
+    Course TEXT
+);
+
+INSERT OR IGNORE INTO Users (Username, Password) VALUES ('admin','admin123');
